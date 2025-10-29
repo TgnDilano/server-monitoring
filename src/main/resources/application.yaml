@@ -1,0 +1,14 @@
+quarkus:
+  application:
+    name: scoring
+  http:
+    port: 8025
+    root-path: /api/v1
+ssh:
+  host:
+  port: 22
+  username:
+  password:
+  connection-timeout: 30000
+  auth-timeout: 30000
+  strict-host-key-checking: false  # Set to true in production!
